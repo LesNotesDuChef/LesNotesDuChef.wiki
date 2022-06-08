@@ -4,3 +4,5 @@ Pile de développement:
   * React-Native (application)
   * Realm (Base de données)
   * Expo (build de l'apk)
+
+[Lien vers les Standards de code](https://github.com/LesNotesDuChef/LesNotesDuChef/wiki/Standards-de-Code)
